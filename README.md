@@ -18,13 +18,13 @@ projet-final/
 ```
 
 ## Installation sur le serveur
-
+Prerequis : Ubuntu, Git et Docker demarre.
 ```bash
 mkdir -p ~/serveur
 cd ~/serveur
-git clone https://github.com/orhanbriel/projet-final.git 
+git clone https://github.com/orhanbriel/projet-final.git projet-final
 cd projet-final
-ls -l scripts/
+ls -la scripts/
 ```
 
 Les deux scripts doivent déjà avoir le droit d’exécution après le clonage.
@@ -54,11 +54,11 @@ Après avoir visité le site, lancez :
 
 `stats.sh` affiche le nombre de requêtes, les erreurs 404, l’adresse IP la plus active et la page la plus demandée.
 
-## Captures à ajouter
+## Résultats attendus
 
-- Résultat de `./scripts/deploy.sh`.
-- Résultat de `./scripts/stats.sh`.
-- Résultat de `curl http://projet-final.test:8081`.
+- `./scripts/deploy.sh` : reconstruit l'image, relance le conteneur et confirme que le site répond.
+- `./scripts/stats.sh` : affiche le nombre de requêtes, les erreurs 404, l'IP la plus active et la page la plus demandée.
+- `curl http://projet-final.test:8081` : renvoie le code HTML de la page d'accueil.
 
 ## Auteurs et contributions
 
