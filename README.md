@@ -19,12 +19,10 @@ projet-final/
 
 ## Installation sur le serveur
 
-Prérequis : Ubuntu, Git et Docker démarré. Remplacez `<URL_DU_DEPOT>` et `<nom-equipe>` par les valeurs de votre projet.
-
 ```bash
 mkdir -p ~/serveur
 cd ~/serveur
-git clone <URL_DU_DEPOT> projet-final
+git clone https://github.com/orhanbriel/projet-final.git 
 cd projet-final
 ls -l scripts/
 ```
@@ -34,14 +32,14 @@ Les deux scripts doivent déjà avoir le droit d’exécution après le clonage.
 Ajoutez le domaine local dans `/etc/hosts` :
 
 ```text
-127.0.0.1 <nom-equipe>.test
+127.0.0.1 projet-final.test
 ```
 
 Puis déployez et vérifiez le site :
 
 ```bash
 ./scripts/deploy.sh
-curl http://<nom-equipe>.test:8081
+curl http://projet-final.test:8081
 ```
 
 `deploy.sh` récupère les dernières modifications, reconstruit l’image Docker, remplace le conteneur `site` et vérifie que le site répond.
@@ -60,9 +58,9 @@ Après avoir visité le site, lancez :
 
 - Résultat de `./scripts/deploy.sh`.
 - Résultat de `./scripts/stats.sh`.
-- Résultat de `curl http://<nom-equipe>.test:8081`.
+- Résultat de `curl http://projet-final.test:8081`.
 
 ## Auteurs et contributions
 
-- **VEGBA Briel** — Bachelor Intelligence Artificielle — <décrire sa contribution>.
-- **VODOUNOU Orhan** — <formation> — <décrire sa contribution>.
+- **VEGBA Briel** — Bachelor IA — Creation du site,ecriture du dockerfile,ecriture du script de deploiement.
+- **VODOUNOU Orhan** — Bachelor IA — ecriture du script des statistiques,redaction du read me.
